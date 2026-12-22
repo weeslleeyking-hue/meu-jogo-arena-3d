@@ -1,0 +1,6 @@
+{
+  "name": "Arenas do Éter",
+  "description": "Jogo 3D PvP Arena Idle 5v5 com sinergias elementais, 10 arenas temáticas, cartas evoluíveis até nível 13, caldeirão místico, baús e passe de batalha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
